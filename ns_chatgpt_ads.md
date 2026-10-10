@@ -2,7 +2,7 @@
 
 Das Plugin verwaltet Entwürfe, Produktkataloge, einwilligungsbasierte Messung und Berichte für freigeschaltete ChatGPT-Werbekonten.
 
-Version 1.1.1 · JTL-Shop ab 5.7.1
+Version 1.3.2 · JTL-Shop ab 5.7.1
 
 ## Installation
 

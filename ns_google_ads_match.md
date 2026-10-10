@@ -2,7 +2,7 @@
 
 Das Plugin überträgt einwilligungsberechtigte Käuferdaten als Hashes an eine Google Ads Customer-Match-Zielgruppe.
 
-Version 1.6.0 · JTL-Shop ab 5.3.0
+Version 1.6.1 · JTL-Shop ab 5.3.0
 
 ## Installation
 

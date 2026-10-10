@@ -2,7 +2,7 @@
 
 Das Plugin überträgt Produkte per Google Merchant API v1 an das Merchant Center und bietet einen optionalen XML-Feed.
 
-Version 2.2.0 · JTL-Shop ab 5.5.0
+Version 2.2.1 · JTL-Shop ab 5.5.0
 
 ## Installation
 

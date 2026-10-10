@@ -2,7 +2,7 @@
 
 Das Plugin kann neue Shop-Bestellnummern zufällig wirken lassen und interne Bestell-IDs aus sichtbaren Kundenkonto-Links entfernen.
 
-Version 2.0.0 · JTL-Shop ab 5.3.0
+Version 2.0.1 · JTL-Shop ab 5.3.0
 
 ## Installation
 

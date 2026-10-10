@@ -2,7 +2,7 @@
 
 Das Plugin stellt unter /image-sitemap.xml eine eigene Sitemap mit Galeriebildern und lokalisierten Produkttiteln bereit.
 
-Version 1.0.0 · JTL-Shop ab 5.3.0
+Version 1.0.1 · JTL-Shop ab 5.3.0
 
 ## Installation
 
