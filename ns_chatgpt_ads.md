@@ -2,7 +2,7 @@
 
 Das Plugin überträgt den Produktkatalog samt Varianten als Feed in ein freigeschaltetes OpenAI-Werbekonto, verwaltet Kampagnenentwürfe, misst Conversions mit Einwilligung und zeigt Berichte.
 
-Version 2.0.0 · JTL-Shop ab 5.7.1
+Version 2.0.5 · JTL-Shop ab 5.7.1
 
 ## Installation
 
