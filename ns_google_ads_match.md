@@ -41,7 +41,7 @@ Wichtig bei jedem Update: JTL-Shop setzt bei einem Plugin-Update den Consent-Ein
 
 Im Reiter „Backfill“ gibt es zwei einmalige Wege, die Liste zu füllen. Customer-Match-Listen sind erst ab 100 Mitgliedern für Kampagnen nutzbar.
 
-- **Klassischer Backfill:** reiht Kund:innen gemäß Einwilligungs-Regel ein (optional ab einem Stichtag). Unter der empfohlenen Consent-Regel übernimmt ein Backfill keine alten Kundendaten ohne nachweisbare Einwilligung. Mit der Standard-Regel „Nur Google-Datenfreigabe-Consent“ (der empfohlenen) reiht der klassische Backfill niemanden ein, weil dabei keine Session vorliegt: Aus dem Altbestand wird keine Einwilligung rückwirkend angenommen.
+- **Klassischer Backfill:** reiht Kund:innen gemäß Einwilligungs-Regel ein (optional ab einem Stichtag). Mit der Standard-Regel „Nur Google-Datenfreigabe-Consent“ (der empfohlenen) reiht er niemanden ein, weil dabei keine Session vorliegt: Aus dem Altbestand wird keine Einwilligung rückwirkend angenommen.
 - **Käufer:innen der letzten Tage übertragen** (ab 1.8.0): die Karte über dem klassischen Backfill, siehe nächster Abschnitt.
 
 ## Käufer:innen der letzten Tage übertragen
@@ -93,7 +93,7 @@ Die Einstellung „Aufbewahrung übertragener Einträge (Tage)“ legt fest, wie
 - Ein gemeinsamer Schlüssel (zum Beispiel dieselbe Telefonnummer bei ausgeschalteter E-Mail-Übertragung) kann dazu führen, dass die Ablehnung einer Person auch den Eintrag einer anderen im Haushalt entfernt.
 - Nach einer Änderung der E-Mail-Adresse entfernt der stündliche Abgleich den alten übertragenen Eintrag; das hinterlässt einen Sperrvermerk. Die Karte überspringt dieses Kundenkonto deshalb als „gesperrt (Widerruf oder Entfernung)“, bis der Vermerk abläuft; eine neue Bestellung mit ausdrücklicher Einwilligung wird trotzdem übertragen.
 - Das Cookie-Protokoll wird je Verarbeitungsabschnitt einmal gelesen. Eine Ablehnung in den Sekunden dazwischen sieht dieser Abschnitt nicht; die Person wird bei ihrem nächsten Besuch entfernt.
-- Fehlt die Zeile eines Kundenkontos ganz in der Kundentabelle (sie wurde gelöscht, nicht nur anonymisiert) und lehnt dieselbe Person ab, bevor das Aufräumen des Plugins seit dieser Löschung gelaufen ist (beim Cronjob ns_gads_sync, in der Regel stündlich), stellt die Ablehnung den Eintrag dieses Kontos zwar auf Entfernung bzw. Sperrvermerk um; das nächste Aufräumen behandelt ihn aber wie die Löschung: Ein Vermerk wird gelöscht, eine Entfernung verschwindet nach Googles Bestätigung. Für diesen Eintrag bleibt dann kein Vermerk.
+- Fehlt die Zeile eines Kundenkontos ganz in der Kundentabelle (sie wurde gelöscht, nicht nur anonymisiert; JTL-Shop 5.8 selbst anonymisiert gelöschte Konten) und lehnt dieselbe Person ab, bevor das Aufräumen des Plugins seit dieser Löschung gelaufen ist (beim Cronjob ns_gads_sync, in der Regel stündlich), stellt die Ablehnung den Eintrag dieses Kontos zwar auf Entfernung bzw. Sperrvermerk um; das nächste Aufräumen behandelt ihn aber wie die Löschung: Ein Vermerk wird gelöscht, eine Entfernung verschwindet nach Googles Bestätigung. Für diesen Eintrag bleibt dann kein Vermerk.
 
 ## Hinweise
 
