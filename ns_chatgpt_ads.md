@@ -2,7 +2,7 @@
 
 Das Plugin überträgt den Produktkatalog samt Varianten als Feed in ein freigeschaltetes OpenAI-Werbekonto, verwaltet Kampagnenentwürfe, misst Conversions mit Einwilligung und zeigt Berichte.
 
-Version 2.1.0 · JTL-Shop ab 5.7.1
+Version 2.1.1 · JTL-Shop ab 5.7.1
 
 ## Installation
 
@@ -13,7 +13,7 @@ Version 2.1.0 · JTL-Shop ab 5.7.1
 ## Konfiguration
 
 1. Konto verbinden: Im Schnellstart den Advertiser API Key einfügen; das Konto wird sofort geprüft.
-2. Produkte prüfen: Im Reiter „Produkte“ Regeln festlegen (Kategorien, Hersteller, Mindestpreis, Lagerbestand, Varianten) und den Katalog prüfen. Jede Variante wird standardmäßig ein eigenes Produkt im Feed; alternativ nur die Hauptvariante je Produkt.
+2. Produkte prüfen: Im Reiter „Produkte“ Regeln festlegen (Kategorien, Hersteller, Mindestpreis, Lagerbestand, Varianten, Zielländer) und den Katalog prüfen. Jede Variante wird standardmäßig ein eigenes Produkt im Feed; alternativ nur die Hauptvariante je Produkt.
 3. Feed verbinden: Im Reiter „Feed“ einen Feed wählen oder anlegen, den SFTP-Zugang mit dem im Shop erzeugten Schlüssel verbinden, den Fingerabdruck des Servers bestätigen und die erste Datei übertragen.
 4. Automatik einschalten: Abstand festlegen; die Zeitplan-Einträge legt das Plugin selbst an. Voraussetzung ist ein laufender Cron des Shops.
 5. Kampagnen: Im Reiter „Kampagnen“ einen Entwurf mit passender Gebotsstrategie (TKP für Impressionen, Ziel-CPC oder Autobid für Klicks, Ziel-CPA oder Autobid für Conversions) anlegen, pausiert übertragen und erst nach genehmigter Anzeigenprüfung ausdrücklich aktivieren.
