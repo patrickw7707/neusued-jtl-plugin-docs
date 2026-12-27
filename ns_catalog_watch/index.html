@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalog Watch | neusued Plugins</title>
+<style>body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#173139;background:#f6faf9;margin:0;line-height:1.6}header{background:#102e35;color:#fff;padding:1.4rem max(1rem,calc((100vw - 900px)/2))}header a{color:#d8f1e9;text-decoration:none;font-weight:700}main{max-width:900px;margin:0 auto;padding:2rem 1rem 4rem}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2}h2{margin-top:2.2rem;border-bottom:1px solid #cddedb;padding-bottom:.4rem}a{color:#075f57}nav{display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0}nav a,.card{background:#fff;border:1px solid #cddedb;border-radius:8px;padding:.6rem 1rem}ol,ul{padding-left:1.4rem}li{margin:.6rem 0}.meta{color:#52676c}.note{background:#e8f4ef;border-left:4px solid #0d7a67;padding:1rem 1.2rem;margin-top:2rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}.card{display:block;text-decoration:none;color:inherit}.card strong{color:#075f57}footer{max-width:900px;margin:0 auto;padding:1rem;color:#52676c;border-top:1px solid #cddedb}code{background:#e8eeee;padding:.1rem .3rem;border-radius:3px}</style>
+</head>
+<body>
+<header><a href="../">neusued Plugins · Hilfe</a></header>
+<main>
+<h1>Catalog Watch</h1>
+<p>Dauerhaft kostenlose Katalog-Qualitätsprüfung und Wawi-Sync-Kontrolle für JTL-Shop 5. Prüft Preise, Varkombis, GPSR-Pflichtangaben, PAngV-Grundpreise, GS1-GTINs, Bild-Alt-Texte, SEO-Daten und Lieferzeiten in einem rein lesenden Durchlauf.</p>
+<p class="meta">Version 1.0.0 · JTL-Shop 5.7.1 bis 5.8.x</p>
+<nav><a href="#installation">Installation</a><a href="#konfiguration">Konfiguration</a><a href="#sync-vergleich">Vorher-Nachher-Vergleich</a><a href="#hinweise">Hinweise</a></nav>
+<section id="installation"><h2>Installation</h2>
+<ol><li>Prüfen Sie, dass Ihr Shop JTL-Shop 5.7.1 bis 5.8.x mit PHP 8.3, 8.4 oder 8.5 sowie MariaDB 10.6+ oder MySQL 8.0+ nutzt.</li><li>Laden Sie das Paket <code>ns_catalog_watch</code> in der JTL-Shop-Pluginverwaltung hoch und installieren Sie <strong>Catalog Watch</strong>.</li><li>Das Plugin legt ausschließlich eigene Tabellen unter <code>xplugin_ns_cwatch_*</code> an. Auf alle JTL-Kerntabellen greift Catalog Watch zu 100 Prozent lesend (<code>SELECT</code>) zu.</li></ol>
+</section>
+<section id="konfiguration"><h2>Konfiguration</h2>
+<ol><li>Öffnen Sie im JTL-Backend <strong>Plugins → Catalog Watch → Übersicht</strong>. Auf Wunsch können Sie zusätzlich das Dashboard-Widget <strong>Catalog Watch</strong> auf Ihrer Backend-Startseite einblenden.</li><li>Wählen Sie oben die zu prüfende <strong>Shop-Sprache</strong> und <strong>Kundengruppe</strong> aus und klicken Sie auf <strong>Katalog jetzt prüfen</strong>.</li><li>Der Scanner durchläuft Ihren Katalog stapelweise im Browser und berechnet anschließend den <strong>Katalog-Health-Score (0 bis 100)</strong>.</li><li>Wechseln Sie in den Reiter <strong>Befunde</strong>, filtern Sie nach Schweregrad, Prüfregel oder Artikelnummer (<code>cArtNr</code>) und laden Sie die vollständige Liste bei Bedarf über <strong>CSV exportieren</strong> herunter.</li></ol>
+</section>
+<section id="sync-vergleich"><h2>Vorher-Nachher-Vergleich beim JTL-Wawi-Abgleich</h2>
+<ol><li>Klicken Sie vor einem größeren JTL-Wawi-Abgleich oder Ameise-Import im Reiter <strong>Übersicht</strong> oder <strong>Sync-Vergleich</strong> auf <strong>Als Referenz-Snapshot speichern</strong>.</li><li>Führen Sie Ihren Abgleich aus JTL-Wawi wie gewohnt durch.</li><li>Starten Sie danach einen neuen Prüflauf und öffnen Sie <strong>Sync-Vergleich</strong>. Sie sehen sofort Artikel mit Preisrutsch, Lagersturz auf 0, verlorener Sichtbarkeit, entfernten Produktbildern oder komplett aus dem Katalog verschwundene Artikel.</li></ol>
+</section>
+<section id="hinweise"><h2>Hinweise</h2>
+<ul><li>Alle acht Prüfregeln dienen der technischen Vollständigkeits- und Plausibilitätskontrolle Ihrer Artikeldaten und ersetzen keine Rechtsberatung (insbesondere zu GPSR und PAngV).</li><li>Stammdatenkorrekturen nehmen Sie wie gewohnt in Ihrer führenden <strong>JTL-Wawi</strong> vor; zu jedem Befund zeigt Catalog Watch den passenden Reparaturweg an.</li><li>Für automatische Hintergrundprüfungen nach jedem Wawi-Sync, Matrix-Läufe über alle Sprachen und Kundengruppen, 90 Tage Snapshot-Historie, 5 Ameise-Reparaturvorlagen und Sofort-Warnungen können Sie jederzeit die Erweiterung <a href="../ns_catalog_watch_pro/">Catalog Watch Pro</a> ergänzen.</li></ul>
+</section>
+</main>
+<footer>neusued GmbH · <a href="https://help.neusued.de/support/">Support kontaktieren</a></footer>
+</body>
+</html>

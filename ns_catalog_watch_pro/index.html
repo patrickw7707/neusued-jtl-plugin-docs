@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalog Watch Pro | neusued Plugins</title>
+<style>body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#173139;background:#f6faf9;margin:0;line-height:1.6}header{background:#102e35;color:#fff;padding:1.4rem max(1rem,calc((100vw - 900px)/2))}header a{color:#d8f1e9;text-decoration:none;font-weight:700}main{max-width:900px;margin:0 auto;padding:2rem 1rem 4rem}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2}h2{margin-top:2.2rem;border-bottom:1px solid #cddedb;padding-bottom:.4rem}a{color:#075f57}nav{display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0}nav a,.card{background:#fff;border:1px solid #cddedb;border-radius:8px;padding:.6rem 1rem}ol,ul{padding-left:1.4rem}li{margin:.6rem 0}.meta{color:#52676c}.note{background:#e8f4ef;border-left:4px solid #0d7a67;padding:1rem 1.2rem;margin-top:2rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}.card{display:block;text-decoration:none;color:inherit}.card strong{color:#075f57}footer{max-width:900px;margin:0 auto;padding:1rem;color:#52676c;border-top:1px solid #cddedb}code{background:#e8eeee;padding:.1rem .3rem;border-radius:3px}</style>
+</head>
+<body>
+<header><a href="../">neusued Plugins · Hilfe</a></header>
+<main>
+<h1>Catalog Watch Pro</h1>
+<p>Pro-Erweiterung zu <a href="../ns_catalog_watch/">Catalog Watch</a>: überwacht JTL-Wawi-Abgleiche automatisch im Hintergrund über alle aktiven Sprachen und Kundengruppen, bewahrt bis zu 90 Tage Snapshot-Historie auf, exportiert fünf spaltengenaue CSV-Reparaturvorlagen für JTL-Wawi Ameise und warnt sofort per E-Mail oder HTTPS-Webhook.</p>
+<p class="meta">Version 1.0.0 · JTL-Shop 5.7.1 bis 5.8.x · Voraussetzung: Catalog Watch (<code>ns_catalog_watch</code>) ab 1.0.0</p>
+<nav><a href="#installation">Installation</a><a href="#konfiguration">Konfiguration</a><a href="#ameise">JTL-Ameise-Reparaturvorlagen</a><a href="#hinweise">Hinweise</a></nav>
+<section id="installation"><h2>Installation</h2>
+<ol><li>Stellen Sie sicher, dass das kostenlose Basis-Plugin <strong>Catalog Watch</strong> (<code>ns_catalog_watch</code>) ab Version 1.0.0 in Ihrem JTL-Shop installiert und aktiviert ist.</li><li>Laden Sie <code>ns_catalog_watch_pro</code> in der JTL-Shop-Pluginverwaltung hoch und installieren Sie <strong>Catalog Watch Pro</strong>. Der Integrations-Check prüft beim Installieren automatisch das Vorhandensein des Basis-Plugins.</li><li>Prüfen Sie unter <strong>System → Aufgabenplaner (Cron)</strong>, dass Ihr JTL-Shop-Cron regelmäßig angestoßen wird. Der Hintergrund-Jobtyp <code>ns_cwatch_monitor</code> wird automatisch registriert.</li></ol>
+</section>
+<section id="konfiguration"><h2>Konfiguration</h2>
+<ol><li>Öffnen Sie <strong>Plugins → Catalog Watch → Pro und Automatik</strong> (oder den Status-Reiter direkt unter <strong>Catalog Watch Pro</strong>).</li><li>Aktivieren Sie die <strong>Automatische Prüfung nach Wawi-Abgleich</strong> und legen Sie die gewünschte <strong>Ruhezeit in Sekunden</strong> (Standard: 180 Sekunden) fest. Das Plugin sammelt eingehende Artikel-, QuickSync- und Lösch-Ereignisse aus <code>dbeS</code> und startet den Prüflauf erst, wenn der Abgleichstoß zur Ruhe gekommen ist.</li><li>Wählen Sie die gewünschte <strong>Snapshot-Aufbewahrung</strong> (bis 90 Tage) für die Multi-Kontext-Matrix über alle aktiven Shop-Sprachen und Kundengruppen.</li><li>Hinterlegen Sie optional eine Empfänger-E-Mail-Adresse für den JTL-Mailer und/oder eine HTTPS-Webhook-URL (Port 443, mit DNS-IP-Pinning gegen SSRF), stellen Sie die Warnschwelle für Preisrutsche (z. B. 30 Prozent) sowie das Cooldown-Intervall ein und senden Sie über <strong>Test-Warnung senden</strong> eine Probe.</li></ol>
+</section>
+<section id="ameise"><h2>JTL-Ameise-Reparaturvorlagen nutzen</h2>
+<ol><li>Öffnen Sie im Reiter <strong>Pro und Automatik</strong> den Bereich <strong>JTL-Ameise-Reparaturvorlagen</strong>.</li><li>Laden Sie je nach Befundart per Klick die vorbereitete CSV-Datei herunter: <strong>Grundpreis/VPE</strong>, <strong>GPSR-Pflichtattribute</strong>, <strong>GTIN/EAN und HAN</strong>, <strong>SEO Meta-Description</strong> oder <strong>Bild-Alt-Texte</strong> (<code>img_alt_1..n</code>).</li><li>Ergänzen Sie die fehlenden Werte in Ihrer Tabellenkalkulation und importieren Sie die Datei direkt über <strong>JTL-Wawi Ameise</strong> in Ihre führenden Artikelstammdaten.</li></ol>
+</section>
+<section id="hinweise"><h2>Hinweise</h2>
+<ul><li>Auch Catalog Watch Pro greift auf alle JTL-Kerntabellen ausschließlich lesend zu; alle Einstellungen, Ereignisse und Snapshots liegen in den gemeinsamen <code>xplugin_ns_cwatch_*</code>-Tabellen.</li><li>Läuft eine 14-tägige Testlizenz ohne anschließenden Kauf aus, deaktiviert JTL-Shop ausschließlich die Pro-Automatik – Ihr kostenloses Basis-Plugin <strong>Catalog Watch</strong> arbeitet ohne Datenverlust weiter.</li><li>Für HTTPS-Webhooks werden ausschließlich öffentliche Zieladressen auf Port 443 akzeptiert; interne und private IP-Bereiche werden zum Schutz vor SSRF abgewiesen.</li></ul>
+</section>
+</main>
+<footer>neusued GmbH · <a href="https://help.neusued.de/support/">Support kontaktieren</a></footer>
+</body>
+</html>
